@@ -9,7 +9,6 @@
     "skipLibCheck": true,
 
     /* Use path aliases */
-    "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"],
       "@test-utils/*": ["./test-utils/*"]
@@ -26,7 +25,8 @@
     /* Linting */
     "strict": true,
     "erasableSyntaxOnly": true,
-    "allowJs": false
+    "allowJs": false,
+    "allowSyntheticDefaultImports": true
   },
   "include": [
     "src",
