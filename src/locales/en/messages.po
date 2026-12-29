@@ -13,17 +13,74 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
+#: src/features/expenses/components/expense-table.tsx:43
+msgid "Actions"
+msgstr "Actions"
+
+#: src/features/expenses/components/expense-edit-row.tsx:36
+msgid "Add amount..."
+msgstr "Add amount..."
+
+#: src/features/expenses/components/expense-edit-row.tsx:31
+msgid "Add description..."
+msgstr "Add description..."
+
+#: src/features/expenses/components/expense-table.tsx:40
+msgid "Amount"
+msgstr "Amount"
+
+#: src/components/undo-notification/undo-notification.tsx:64
+#: src/features/expenses/components/expense-edit-row.tsx:41
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/features/expenses/components/expense-table.tsx:37
+msgid "Category"
+msgstr "Category"
+
+#: src/features/expenses/constants.ts:8
+msgid "Child Care"
+msgstr "Child Care"
+
 #: src/config/paths.ts:42
 msgid "Config"
 msgstr "Config"
+
+#: src/features/expenses/components/expense-table.tsx:31
+msgid "Date"
+msgstr "Date"
+
+#: src/features/expenses/components/expense-view-row.tsx:62
+msgid "Delete"
+msgstr "Delete"
+
+#: src/features/expenses/components/expense-view-row.tsx:36
+msgid "Deleting expense"
+msgstr "Deleting expense"
+
+#: src/features/expenses/components/expense-table.tsx:34
+msgid "Description"
+msgstr "Description"
+
+#: src/features/expenses/components/expense-view-row.tsx:61
+msgid "Edit"
+msgstr "Edit"
 
 #: src/config/paths.ts:27
 msgid "Expenses"
 msgstr "Expenses"
 
+#: src/features/expenses/constants.ts:7
+msgid "Food"
+msgstr "Food"
+
 #: src/config/paths.ts:22
 msgid "Incomes"
 msgstr "Incomes"
+
+#: src/features/expenses/components/expense-table.tsx:51
+msgid "No data available"
+msgstr "No data available"
 
 #: src/config/paths.ts:37
 msgid "Plans"
@@ -33,9 +90,17 @@ msgstr "Plans"
 msgid "Pockets"
 msgstr "Pockets"
 
+#: src/features/expenses/components/expense-edit-row.tsx:40
+msgid "Save"
+msgstr "Save"
+
 #: src/components/layouts/shell-header.tsx:45
 msgid "select language"
 msgstr "select language"
+
+#: src/features/expenses/components/expense-view-row.tsx:60
+msgid "Split"
+msgstr "Split"
 
 #: src/config/paths.ts:17
 msgid "Stats"
