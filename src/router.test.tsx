@@ -1,7 +1,7 @@
 import { createMemoryRouter } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
 
-import routes from "@/app/routes/app/routes.tsx";
+import routes from "@/app/routes/routes.tsx";
 import { paths } from "@/config/paths.ts";
 import { render, expect, test, userEvent } from '@test-utils/setup.ts';
 

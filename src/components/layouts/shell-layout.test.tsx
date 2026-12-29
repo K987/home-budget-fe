@@ -14,10 +14,14 @@ test('renders all menu items in Navbar', async () => {
   const Stub = createRoutesStub([
     {
       path: '/',
+      children: [
+        {
+          index: true,
+          Component: () => <div>Test Child</div>
+        },
+      ],
       Component: () => (
-        <ShellLayout>
-          <div>Test Child</div>
-        </ShellLayout>
+        <ShellLayout />
       ),
     },
   ]);
