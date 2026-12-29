@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "enhanced-message-context": {
+      "commit": "0aae72c4f2733d75276cf7ac083997a29255f007",
+      "computedHash": "a5759a286c86816118acc501ebab02945e8e8e71fbf9afe666bc0b41dea34b59",
+      "skillPath": "skills/enhanced-message-context/SKILL.md",
+      "source": "lingui/skills",
+      "sourceType": "github"
+    },
+    "find-unwrapped-strings": {
+      "commit": "0aae72c4f2733d75276cf7ac083997a29255f007",
+      "computedHash": "4ae77e8bbbc6a3e755bb921b6714c1cf1b1c85617d62c3b80c4ce32c0a8fdbd9",
+      "skillPath": "skills/find-unwrapped-strings/SKILL.md",
+      "source": "lingui/skills",
+      "sourceType": "github"
+    },
+    "lingui-best-practices": {
+      "commit": "0aae72c4f2733d75276cf7ac083997a29255f007",
+      "computedHash": "3e86521a283b63805aa916f2713728b92730cffd3c763f29222b0ed28f2fa095",
+      "skillPath": "skills/lingui-best-practices/SKILL.md",
+      "source": "lingui/skills",
+      "sourceType": "github"
+    },
+    "lingui-framework-setup": {
+      "commit": "0aae72c4f2733d75276cf7ac083997a29255f007",
+      "computedHash": "86b2edbff4ca4b802fb3a2d225a8ace30ebf5eeff3737604f84ebb2d4f011c11",
+      "skillPath": "skills/lingui-framework-setup/SKILL.md",
+      "source": "lingui/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
