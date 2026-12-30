@@ -20,6 +20,7 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 export default defineConfig([
   globalIgnores([
     'dist',
+    'storybook-static',
     'node_modules/*',
     'eslint.config.ts',
     'src/locales/*',
@@ -30,11 +31,6 @@ export default defineConfig([
     plugins: {
       'check-file': checkFile,
       'import-x': importX,
-      reactHooks: reactHooks,
-      reactRefresh: reactRefresh,
-      react: react,
-      dom: dom,
-      pluginLingui: pluginLingui,
     },
     extends: [
       js.configs.recommended,
@@ -53,8 +49,6 @@ export default defineConfig([
         ...globals.browser,
       },
       parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
         ecmaFeatures: {
           jsx: true,
         },
@@ -113,12 +107,10 @@ export default defineConfig([
   },
   {
     files: ['**/*.test.{ts,tsx}'],
-    plugins: { vitest },
     extends: [vitest.configs.recommended],
   },
   {
     files: ['**/*.stories.{ts,tsx}'],
-    plugins: { storybook },
     extends: [storybook.configs['flat/recommended']],
   },
 ]);
