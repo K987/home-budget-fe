@@ -23,7 +23,7 @@
 * Testing: Vitest `5.0.3` (see [vitest config](../viteest.config.ts)).
   Tests are Vitest browser tests executed in headless Chromium through Playwright. 
 * Linting and formatting: ESLint `10.12.0` (see [ESLint config](../eslint.config.ts).
-* I18n: Lingui `5.9.1` (see [lingui config](../lingui.config.ts)).
+* I18n: Lingui `6.13.0` (see [Lingui config](../lingui.config.ts)). The shared [Vite config](../vite.config.ts) enables Lingui's native macro transform for the app, Vitest, and Storybook.
 * Component library: Mantine `9.7.1`.
 * UI workflow: Storybook `10.2.8`.
 

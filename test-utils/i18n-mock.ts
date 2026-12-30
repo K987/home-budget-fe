@@ -21,11 +21,15 @@ function isMessageDescriptor(obj: unknown): obj is MessageDescriptor {
   );
 }
 
+function translate(msg: unknown) {
+  return `i18n: ${isMessageDescriptor(msg) ? msg.message : String(msg)}`;
+}
+
 vi.mock('@lingui/react', () => ({
   useLingui: () => ({
-    _: (msg: unknown) =>
-      `i18n: ${isMessageDescriptor(msg) ? msg.message : String(msg)}`,
+    _: translate,
     i18n: {
+      _: translate,
       date: (d: string) => `i18n: ${d}`,
       number: (n: number, format: Intl.NumberFormatOptions) => {
         if (format.style === 'currency' && format.currency) {

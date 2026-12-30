@@ -16,9 +16,9 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@lingui/core": "^5.9.1",
-    "@lingui/detect-locale": "^5.9.1",
-    "@lingui/react": "^5.9.1",
+    "@lingui/core": "^6.13.0",
+    "@lingui/detect-locale": "^6.13.0",
+    "@lingui/react": "^6.13.0",
     "@mantine/core": "^9.7.1",
     "@mantine/dates": "^9.7.2",
     "@mantine/hooks": "^9.7.1",
@@ -30,13 +30,10 @@
     "react-router": "^7.13.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.7",
     "@chromatic-com/storybook": "^5.0.1",
     "@eslint/js": "^10.0.1",
-    "@lingui/babel-plugin-lingui-macro": "^5.9.1",
-    "@lingui/cli": "^5.9.1",
-    "@lingui/vite-plugin": "^5.9.1",
-    "@rolldown/plugin-babel": "^0.2.4",
+    "@lingui/cli": "^6.13.0",
+    "@lingui/vite-plugin": "^6.13.0",
     "@storybook/addon-a11y": "^10.2.8",
     "@storybook/addon-docs": "^10.2.8",
     "@storybook/addon-onboarding": "^10.2.8",

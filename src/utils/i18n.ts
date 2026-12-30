@@ -20,10 +20,7 @@ export const defaultLocale = 'en';
  * @param locale any locale string
  */
 export const dynamicActivate = async (locale: string) => {
-  const { messages } = await import(
-    /* @vite-ignore */
-    `../locales/${locale}/messages.po`
-  );
+  const { messages } = await import(`../locales/${locale}/messages.po`);
   i18n.load(locale, messages);
   i18n.activate(locale);
 }

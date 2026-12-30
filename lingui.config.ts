@@ -7,6 +7,7 @@ export default defineConfig({
     {
       path: '<rootDir>/src/locales/{locale}/messages',
       include: ['src'],
+      exclude: ['**/__screenshots__/**'],
     },
   ],
 });
