@@ -1,8 +1,8 @@
 import { useDisclosure } from '@mantine/hooks';
 
 import type Expense from "@/features/expenses/api/expense.ts";
-import ExpenseViewRow from "@/features/expenses/components/expense-view-row.tsx";
 import ExpenseEditRow from "@/features/expenses/components/expense-edit-row.tsx";
+import ExpenseViewRow from "@/features/expenses/components/expense-view-row.tsx";
 
 interface ExpenseRowProps {
     expense: Expense;

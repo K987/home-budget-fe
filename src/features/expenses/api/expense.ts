@@ -7,11 +7,8 @@ export default interface Expense {
     currency: string;
 }
 
-const ExpenseCategory = {
-    FOOD: 'FOOD',
-    CHILD_CARE: 'CHILD_CARE',
-} as const;
+const ExpenseCategories = ['FOOD', 'CHILD_CARE'] as const;
 
-type ExpenseCategory = (typeof ExpenseCategory)[keyof typeof ExpenseCategory];
+type ExpenseCategory = (typeof ExpenseCategories)[number];
 
-export { ExpenseCategory };
+export { ExpenseCategories, type ExpenseCategory };

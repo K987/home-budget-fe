@@ -17,11 +17,11 @@ msgstr ""
 msgid "Actions"
 msgstr "Actions"
 
-#: src/features/expenses/components/expense-edit-row.tsx:36
+#: src/features/expenses/components/expense-edit-row.tsx:51
 msgid "Add amount..."
 msgstr "Add amount..."
 
-#: src/features/expenses/components/expense-edit-row.tsx:31
+#: src/features/expenses/components/expense-edit-row.tsx:33
 msgid "Add description..."
 msgstr "Add description..."
 
@@ -30,7 +30,7 @@ msgid "Amount"
 msgstr "Amount"
 
 #: src/components/undo-notification/undo-notification.tsx:64
-#: src/features/expenses/components/expense-edit-row.tsx:41
+#: src/features/expenses/components/expense-edit-row.tsx:61
 msgid "Cancel"
 msgstr "Cancel"
 
@@ -90,7 +90,7 @@ msgstr "Plans"
 msgid "Pockets"
 msgstr "Pockets"
 
-#: src/features/expenses/components/expense-edit-row.tsx:40
+#: src/features/expenses/components/expense-edit-row.tsx:58
 msgid "Save"
 msgstr "Save"
 
