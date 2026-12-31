@@ -1,7 +1,7 @@
 export * from 'vitest';
 export * from 'vitest/browser';
 
-export { mockI18nActivate, mockI18nLoad } from './i18n-mock.ts';
+export { mockI18nActivate, mockI18nLoad, mockI18nLoadAndActivate } from './i18n-mock.ts';
 
 export {
   mockMantineToggleColorScheme,

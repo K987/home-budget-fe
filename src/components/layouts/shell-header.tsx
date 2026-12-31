@@ -1,4 +1,4 @@
-import { useLingui } from '@lingui/react/macro';
+import { Trans, useLingui } from '@lingui/react/macro';
 import {
   ActionIcon,
   Flex,
@@ -12,7 +12,7 @@ import {
 import { GrLanguage } from 'react-icons/gr';
 import { MdDarkMode, MdLightMode } from 'react-icons/md';
 
-import { dynamicActivate, locales } from '@/utils/i18n.ts';
+import { locales, selectLocale } from '@/utils/i18n.ts';
 
 const ShellHeader = () => {
   const { toggleColorScheme } = useMantineColorScheme({
@@ -31,7 +31,11 @@ const ShellHeader = () => {
       direction="row"
       wrap="nowrap"
     >
-      <div>Logo</div>
+      <div>
+        <Trans comment="Placeholder text where the household budget app logo will appear">
+          Logo
+        </Trans>
+      </div>
       <div />
       {/* Empty spacer */}
       <Group gap="md">
@@ -51,7 +55,7 @@ const ShellHeader = () => {
             {Object.entries(locales).map(([key, value]) => (
               <Menu.Item
                 key={key}
-                onClick={() => dynamicActivate(key)}
+                onClick={() => selectLocale(key)}
                 aria-label={value.name}
                 leftSection={
                   <Image
