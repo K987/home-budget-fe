@@ -1,3 +1,4 @@
+import { Trans } from '@lingui/react/macro';
 import { type RouteObject } from 'react-router';
 
 import ConfigRoute from '@/app/routes/config.tsx';
@@ -7,13 +8,17 @@ import PocketsRoute from '@/app/routes/pockets.tsx';
 import StatsRoute from '@/app/routes/stats.tsx';
 import ShellLayout from '@/components/layouts/shell-layout.tsx';
 import { paths } from '@/config/paths.ts';
-import {ExpenseLayout} from "@/features/expenses/components/expense-layout.tsx";
+import { ExpenseLayout } from '@/features/expenses/components/expense-layout.tsx';
 
 export const routes: RouteObject[] = [
   {
     path: paths.home.path,
     Component: ShellLayout,
-    ErrorBoundary: () => <div>Ooops... something really bad happened</div>,
+    ErrorBoundary: () => (
+      <div>
+        <Trans>Ooops... something really bad happened</Trans>
+      </div>
+    ),
     children: [
       {
         index: true,
@@ -26,7 +31,13 @@ export const routes: RouteObject[] = [
       {
         path: paths.app.expenses.path,
         Component: ExpenseLayout,
-        ErrorBoundary: () => <div>Some error message</div>,
+        ErrorBoundary: () => (
+          <div>
+            <Trans comment="Generic placeholder when a household budget page cannot be displayed">
+              Some error message
+            </Trans>
+          </div>
+        ),
       },
       {
         path: paths.app.pockets.path,

@@ -78,9 +78,18 @@ msgstr "Food"
 msgid "Incomes"
 msgstr "Incomes"
 
+#. Placeholder text where the household budget app logo will appear
+#: src/components/layouts/shell-header.tsx:35
+msgid "Logo"
+msgstr "Logo"
+
 #: src/features/expenses/components/expense-table.tsx:51
 msgid "No data available"
 msgstr "No data available"
+
+#: src/app/routes/routes.tsx:19
+msgid "Ooops... something really bad happened"
+msgstr "Ooops... something really bad happened"
 
 #: src/config/paths.ts:37
 msgid "Plans"
@@ -94,9 +103,19 @@ msgstr "Pockets"
 msgid "Save"
 msgstr "Save"
 
-#: src/components/layouts/shell-header.tsx:45
+#: src/components/layouts/shell-header.tsx:49
 msgid "select language"
 msgstr "select language"
+
+#. Generic placeholder when a household budget page cannot be displayed
+#: src/app/routes/config.tsx:14
+#: src/app/routes/incomes.tsx:14
+#: src/app/routes/plans.tsx:14
+#: src/app/routes/pockets.tsx:14
+#: src/app/routes/routes.tsx:36
+#: src/app/routes/stats.tsx:14
+msgid "Some error message"
+msgstr "Some error message"
 
 #: src/features/expenses/components/expense-view-row.tsx:60
 msgid "Split"
@@ -106,6 +125,6 @@ msgstr "Split"
 msgid "Stats"
 msgstr "Stats"
 
-#: src/components/layouts/shell-header.tsx:75
+#: src/components/layouts/shell-header.tsx:79
 msgid "toggle color scheme"
 msgstr "toggle color scheme"

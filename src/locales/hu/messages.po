@@ -44,7 +44,7 @@ msgstr "Gyermekgondozás"
 
 #: src/config/paths.ts:42
 msgid "Config"
-msgstr "Beallítások"
+msgstr "Beállítások"
 
 #: src/features/expenses/components/expense-table.tsx:31
 msgid "Date"
@@ -78,9 +78,18 @@ msgstr "Étel"
 msgid "Incomes"
 msgstr "Bevételek"
 
+#. Placeholder text where the household budget app logo will appear
+#: src/components/layouts/shell-header.tsx:35
+msgid "Logo"
+msgstr "Logó"
+
 #: src/features/expenses/components/expense-table.tsx:51
 msgid "No data available"
 msgstr "Nincs megjeleníthető adat"
+
+#: src/app/routes/routes.tsx:19
+msgid "Ooops... something really bad happened"
+msgstr "Hoppá... súlyos hiba történt"
 
 #: src/config/paths.ts:37
 msgid "Plans"
@@ -94,9 +103,19 @@ msgstr "Zsebek"
 msgid "Save"
 msgstr "Mentés"
 
-#: src/components/layouts/shell-header.tsx:45
+#: src/components/layouts/shell-header.tsx:49
 msgid "select language"
 msgstr "Nyelv kiválasztása"
+
+#. Generic placeholder when a household budget page cannot be displayed
+#: src/app/routes/config.tsx:14
+#: src/app/routes/incomes.tsx:14
+#: src/app/routes/plans.tsx:14
+#: src/app/routes/pockets.tsx:14
+#: src/app/routes/routes.tsx:36
+#: src/app/routes/stats.tsx:14
+msgid "Some error message"
+msgstr "Hiba történt"
 
 #: src/features/expenses/components/expense-view-row.tsx:60
 msgid "Split"
@@ -106,6 +125,6 @@ msgstr "Szétosztás"
 msgid "Stats"
 msgstr "Statisztikák"
 
-#: src/components/layouts/shell-header.tsx:75
+#: src/components/layouts/shell-header.tsx:79
 msgid "toggle color scheme"
 msgstr "színtéma váltása"

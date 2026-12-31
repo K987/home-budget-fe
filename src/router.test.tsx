@@ -1,8 +1,8 @@
 import { createMemoryRouter } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
 
-import routes from "@/app/routes/routes.tsx";
-import { paths } from "@/config/paths.ts";
+import routes from '@/app/routes/routes.tsx';
+import { paths } from '@/config/paths.ts';
 import { render, expect, test, userEvent } from '@test-utils/setup.ts';
 
 const renderAt = async (url: string) => {
@@ -14,7 +14,12 @@ const renderAt = async (url: string) => {
 test.each(Object.values(paths.app))('renders $name.message at $path with active link', async (entry) => {
   const { getByTitle, getByRole } = await renderAt('/' + entry.path);
 
-  await expect.element(getByTitle(entry.name.message as string, { exact: true })).toBeInTheDocument();
+  const title = `i18n: ${entry.name.message}`;
+  const page = getByTitle(title, { exact: true });
+  await expect.element(page).toBeInTheDocument();
+  if (entry !== paths.app.expenses) {
+    await expect.element(page).toHaveTextContent(title);
+  }
 
   const link = getByRole('link', { name: entry.name.message as string });
   await expect.element(link).toHaveAttribute('aria-current', 'page');
@@ -36,6 +41,6 @@ test.each(Object.values(paths.app))('link navigates to $path', async (entry) => 
 
   await userEvent.click(link)
 
-  await expect.element(getByTitle(entry.name.message as string, { exact: true })).toBeInTheDocument();
+  await expect.element(getByTitle(`i18n: ${entry.name.message}`, { exact: true })).toBeInTheDocument();
   expect(router.state.location.pathname).toBe(entry.path.startsWith('/') ? entry.path : '/' + entry.path);
 });
